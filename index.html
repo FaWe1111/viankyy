@@ -1,0 +1,1598 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Pre moju najmilšiu lásku ✨❤️</title>
+    
+    <!-- Google Fonts: Romantické písmo Playfair Display + čisté Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        pine: {
+                            950: '#16070d',
+                            900: '#240b15',
+                            800: '#361120',
+                            700: '#4a182c',
+                        },
+                        gold: {
+                            200: '#ffe4ea',
+                            300: '#fda4af',
+                            400: '#f43f5e',
+                            500: '#e11d48',
+                            600: '#be123c',
+                        },
+                        berry: {
+                            700: '#881337',
+                            800: '#4c0519',
+                        },
+                        cream: '#fff5f7'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        * {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #16070d;
+            background-image: 
+                radial-gradient(circle at 20% 15%, rgba(244, 63, 94, 0.18) 0%, transparent 45%),
+                radial-gradient(circle at 80% 45%, rgba(251, 191, 36, 0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 85%, rgba(136, 19, 55, 0.35) 0%, transparent 60%);
+            color: #fff5f7;
+            overflow-x: hidden;
+        }
+
+        .gold-glow {
+            box-shadow: 0 0 28px rgba(244, 63, 94, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+        }
+
+        .gold-text-glow {
+            text-shadow: 0 2px 20px rgba(253, 164, 175, 0.42);
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .gift-card {
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+        }
+        .gift-card:active {
+            transform: scale(0.96);
+        }
+
+        .gift-card-highlight {
+            transform: scale(1.04) !important;
+            border-color: #ffe4ea !important;
+            box-shadow: 0 0 32px rgba(244, 63, 94, 0.65), inset 0 0 14px rgba(255, 228, 234, 0.35) !important;
+            z-index: 10;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.35; transform: scale(0.9); }
+            50% { opacity: 1; transform: scale(1.15); }
+        }
+        .fairy-light {
+            animation: twinkle var(--dur, 2.5s) ease-in-out infinite;
+            animation-delay: var(--delay, 0s);
+        }
+
+        @keyframes sheetSlideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px) scale(0.98);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        .modal-animate {
+            animation: sheetSlideUp 0.34s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        #scratchCanvas {
+            touch-action: none;
+            cursor: pointer;
+        }
+
+        @keyframes auroraFloat {
+            0%, 100% {
+                transform: translate3d(0, 0, 0) scale(1);
+                opacity: 0.72;
+            }
+            50% {
+                transform: translate3d(12px, -18px, 0) scale(1.12);
+                opacity: 1;
+            }
+        }
+
+        @keyframes pulseLoveGlow {
+            0%, 100% {
+                text-shadow: 0 0 22px rgba(253, 164, 175, 0.45), 0 0 48px rgba(244, 63, 94, 0.32);
+                transform: scale(1);
+            }
+            50% {
+                text-shadow: 0 0 34px rgba(255, 228, 234, 0.75), 0 0 68px rgba(244, 63, 94, 0.55);
+                transform: scale(1.025);
+            }
+        }
+
+        .aurora-orb-gold {
+            animation: auroraFloat 7s ease-in-out infinite;
+        }
+
+        .aurora-orb-rose {
+            animation: auroraFloat 9s ease-in-out infinite reverse;
+        }
+
+        .love-title-glow {
+            animation: pulseLoveGlow 3.2s ease-in-out infinite;
+        }
+
+        .screen-wow-exit {
+            opacity: 0 !important;
+            transform: scale(1.07) !important;
+            filter: blur(12px);
+            pointer-events: none !important;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-400 selection:text-cream pb-24">
+
+    <!-- ===================================================================== -->
+    <!-- KONFIGURÁCIA PRE TEBA (UPRAV SI FOTKY, PRÍBEHY A HÁDANKY TU V KÓDE)  -->
+    <!-- ===================================================================== -->
+    <script>
+        /**
+         * 1. NASTAVENIE ÚVODNÉHO PRIVÍTANIA, TREZORU A ODPOČÍTAVANIA
+         */
+        const CONFIG = {
+            introLoveText: "I lovee youu",
+            introPhotoUrl: "./uvod_kytica.JPG",
+            introPhotoCaption: "Pre teba s láskou ❤️",
+            introEnjoyText: "uži si tieto dníčky naplno",
+            introSubText: "Malý kúsok môjho srdca, len pre teba ✨",
+            introButtonText: "Otvoriť prekvapenie",
+            // 6-miestny zakódovaný text "ILOVEU" cez písmená na klávesnici (I=4, L=5, O=6, V=8, E=3, U=8)
+            vaultPin: "456838",
+            vaultHint: "",
+            countdownTarget: "2026-12-24T17:00:00",
+            partnerName: "láska moja",
+            dateSubtitle: "Len my dvaja • Vyber si, ktoré prekvapenie odhalíš",
+            heroTitle: "Z celého srdca ťa ľúbim,",
+            heroMessage: "Pripravil som pre teba 8 tajomných balíčkov. Môžeš si ich vyberať podľa nálady, podľa indícií alebo nechať rozhodnúť osud lásky — každý balíček skrýva hádanku a príbeh o nás!",
+            storageKey: "laska_darceky_stav_v3",
+            vaultSessionKey: "laska_trezor_odomknuty_v3"
+        };
+
+        /**
+         * 2. VAŠE SPOLOČÉ FOTKY
+         */
+        const PHOTOS = [
+            {
+                url: "./vianocne_nakupovanie.JPG",
+                caption: "Naše spoločné nakupovaničko",
+                date: "Spomienka #1"
+            },
+            {
+                url: "./varenie_pre_simona.JPG",
+                caption: "Varenie a pečenie pre Šimona, keď ochorel",
+                date: "Spomienka #2"
+            },
+            {
+                url: "./zapad_slnka_na_luke.JPG",
+                caption: "Naše spoločné čakanie na západ slniečka na lúke",
+                date: "Spomienka #3"
+            }
+        ];
+
+        function getImageCandidates(url) {
+            if (!url) return [];
+            const clean = url.trim();
+            const dotIdx = clean.lastIndexOf('.');
+            const base = dotIdx > 0 ? clean.slice(0, dotIdx) : clean;
+            const baseNameOnly = base.replace(/^\.\/(fotky\/)?/, '');
+
+            const candidates = [
+                clean,
+                `${base}.jpg`,
+                `${base}.JPG`,
+                `${base}.jpeg`,
+                `${base}.JPEG`,
+                `./${baseNameOnly}.jpg`,
+                `./${baseNameOnly}.JPG`,
+                `./fotky/${baseNameOnly}.jpg`,
+                `./fotky/${baseNameOnly}.JPG`
+            ];
+            return [...new Set(candidates)];
+        }
+
+        function handleSmartImageError(imgEl, fallbackId) {
+            const rawList = imgEl.getAttribute('data-candidates');
+            let idx = parseInt(imgEl.getAttribute('data-cand-idx') || '0', 10);
+            let list = [];
+            try {
+                list = JSON.parse(rawList || '[]');
+            } catch (e) {
+                list = [];
+            }
+
+            idx += 1;
+            if (idx < list.length) {
+                imgEl.setAttribute('data-cand-idx', String(idx));
+                imgEl.src = list[idx];
+            } else {
+                imgEl.classList.add('hidden');
+                if (fallbackId) {
+                    const fb = document.getElementById(fallbackId);
+                    if (fb) fb.classList.remove('hidden');
+                } else if (imgEl.nextElementSibling) {
+                    imgEl.nextElementSibling.classList.remove('hidden');
+                }
+            }
+        }
+
+        /**
+         * 3. VŠETKÝCH 8 DARČEKOV — KATEGÓRIE VÝBERU, HÁDANKY A PRÍBEHY
+         */
+        const GIFTS = [
+            {
+                id: 1,
+                category: "sladke",
+                moodBadge: "✨ Maličkosť",
+                tag: "Hádanka #1",
+                packageLook: "Malý rozkošný balíček #1",
+                title: "Tajomstvo bozkov v zime",
+                shortHint: "Hádanka: Čo chráni tvoje pery pred chladom?",
+                story: "Keďže si prirodzene nádherná a takmer vôbec sa nemaľuješ, nechcel som kupovať žiadnu dekoratívnu kozmetiku naslepo. Namiesto toho som siahol po maličkosti v rozkošnom balení, ktorá sa ti zíde vždy, keď vonku fúka vietor.",
+                hint: "HÁDANKA: Nemám farbu, no predsa krášlim. Keď fúka vietor a mráz štípe, jemne sa ťa dotknem, aby tvoje úsmevy a bozky zostali hebké. Čo som?",
+                secretClue: "Vnútri sa ich ukrýva hneď niekoľko na striedanie — každý iný, no rovnako sladký ✨",
+                iconType: "sparkles"
+            },
+            {
+                id: 2,
+                category: "teplo",
+                moodBadge: "🧣 Hrejivé",
+                tag: "Hádanka #2",
+                packageLook: "Mäkký podlhovastý balíček #2",
+                title: "Objatie, keď nie som pri tebe",
+                shortHint: "Hádanka: Čo ťa objíme okolo krku v chlade?",
+                story: "Chcel som aspoň kúskom vkročiť aj do tvojho outfitu a vybrať niečo, čo sa ti bude ľahko kombinovať ku všetkému. Zvolil som nadčasový, nenápadný kúsok v teplej farbe, ktorý je na dotyk ako obláčik.",
+                hint: "HÁDANKA: Nemám ruky, ale keď vyjdeš do zimy, nežne ťa objímem okolo krku a nepustím k tebe ani kúsok chladu. Čo som?",
+                secretClue: "Má teplý zemitý odtieň a hodí sa ku každému kabátu 🤎",
+                iconType: "heart"
+            },
+            {
+                id: 3,
+                category: "spolu",
+                moodBadge: "❤️ O nás",
+                tag: "Hádanka #3",
+                packageLook: "Tenký ľahký balíček #3",
+                title: "Strážca našej lásky v tvojej dlani",
+                shortHint: "Hádanka: Čo držíš v ruke desiatkykrát denne?",
+                story: "Chcel som pre teba niečo, čo ti bude pripomínať mňa každý jeden deň, aj keď práve nie sme spolu. Vybral som to s myšlienkou na nás dvoch — vždy keď sa na to pozrieš, spomenieš si, ako veľmi ťa ľúbim.",
+                hint: "HÁDANKA: Sám o sebe som len tenký a prázdny, no keď ma spojíš s vecou, ktorú držíš v ruke najčastejšie za celý deň, chránim ju a pripomínam ti nás dvoch. Čo som?",
+                secretClue: "Hneď po rozbalení ma môžeš nasadiť na svojho najvernejšieho vreckového parťáka ❤️",
+                iconType: "star"
+            },
+            {
+                id: 4,
+                category: "teplo",
+                moodBadge: "☁️ Hebké",
+                tag: "Hádanka #4",
+                packageLook: "Veľký nadýchaný balíček #4",
+                title: "Snehobiely obláčik na oddych",
+                shortHint: "Hádanka: Čo ťa prikryje pri spoločnom filme?",
+                story: "Najprv som chcel vybrať nejakú úplne bláznivú a divokú verziu, no nakoniec som siahol po čistej bielej, lebo je neuveriteľne hebká. Až potom mi napadlo, že ich už máš doma asi milión… ale takáto mäkučká sa ti určite nestratí!",
+                hint: "HÁDANKA: Som snehobiela, obrovská a ľahká ako pierko. Večer sa do mňa zababušíš pri čaji alebo filme a hneď je svet krajší. Čo som?",
+                secretClue: "Aj keď ich máš doma milión, takáto hebká bude tvoja najobľúbenejšia 🤍",
+                iconType: "heart"
+            },
+            {
+                id: 5,
+                category: "spolu",
+                moodBadge: "🧩 Spoločný čas",
+                tag: "Hádanka #5",
+                packageLook: "Pevná záhadná škatuľa #5",
+                title: "Spoločné chvíle kúsok po kúsku",
+                shortHint: "Hádanka: Čo vznikne len vtedy, keď to poskladáme spolu?",
+                story: "Tento kúsok bolo celkom ťažké zohnať, ale veľmi som ho pre nás chcel. Nie je to len vec na poličku — je to náš spoločný čas, kedy si vedľa seba sadneme, budeme sa rozprávať a vytvoríme niečo krásne.",
+                hint: "HÁDANKA: Keď ma otvoríš, som len chaos stoviek malých kúskov. No keď nám dvom dáš čas a trpezlivosť, spojíme sa do jedného dokonalého obrazu. Čo som?",
+                secretClue: "Zatras krabičkou — počuješ tie desiatky malých tajomstiev vnútri? ❤️",
+                iconType: "gift"
+            },
+            {
+                id: 6,
+                category: "teplo",
+                moodBadge: "🩷 Štýl & teplo",
+                tag: "Hádanka #6",
+                packageLook: "Väčší mäkký balíček #6",
+                title: "Kúsok tepla vo farbe vášne",
+                shortHint: "Hádanka: Čo si oblečieš, keď chceš pohodlie a štýl?",
+                story: "Okrem drobností som ti chcel vybrať aj poriadny kúsok na nosenie, v ktorom sa budeš cítiť skvele. Zvolil som sýtu, krásnu farbu lásky a strih, po ktorom siahneš vždy, keď budeš chcieť teplo a pohodlie.",
+                hint: "Mám farbu cukrovej vaty a jarných kvetov, praktické zapínanie vpredu a vlastnú kapucňu pre prípad, že zafúka vietor. Čo som?",
+                secretClue: "Tento svetloružový odtieň ti bude neskutočne svedčať ✨",
+                iconType: "gift"
+            },
+            {
+                id: 7,
+                category: "spolu",
+                moodBadge: "🧸 Poklad",
+                tag: "Hádanka #7",
+                packageLook: "Mäkký balíček s číslom #7",
+                title: "Tri dni pátrania po poklade",
+                shortHint: "Hádanka: Kto v rukách drží moje srdce pre teba?",
+                story: "Toto bola absolútne najnáročnejšia misia. Hľadal som ho tri dni v kuse po celom internete, lebo som nevedel nájsť presne takého, akého som si vysníval. Nevzdal som sa a nakoniec som ho vypátral!",
+                hint: "HÁDANKA: Som snehobiely, nikdy neodvrávam, môžem ťa objímať celú noc a v labkách pre teba držím jasný symbol lásky. Kto som?",
+                secretClue: "Tri dni hľadania stáli za tento moment, keď si ho pritúliš ❤️",
+                iconType: "heart"
+            },
+            {
+                id: 8,
+                category: "sladke",
+                moodBadge: "💎 Osobné",
+                tag: "Hádanka #8",
+                packageLook: "Úplne najmenšia škatuľka #8",
+                title: "Dve polovice, ktoré patria k sebe",
+                shortHint: "Hádanka: Čo sa jemne leskne a má dve časti?",
+                story: "Chcel som, aby si mala aj niečo jemné a osobné, čo ti bude pripomínať naše spojenie. Skladá sa z dvoch častí a veľmi dúfam, že sa ti bude páčiť a budeš to rada nosiť.",
+                hint: "HÁDANKA: Som maličký, jemne sa trblietam a skladám sa z dvoch častí — tak ako ty a ja patríme k sebe. Čo som?",
+                secretClue: "Najmenší balíček pod stromčekom, no s najväčším symbolom nás dvoch ✨",
+                iconType: "star"
+            }
+        ];
+
+        /**
+         * 4. ZÁVEREČNÉ PREKVAPENIE PO OTVORENÍ VŠETKÝCH 8 BALÍČKOV
+         */
+        const FINAL_SURPRISE = {
+            badge: "Všetkých 8 balíčkov odhalených ✨",
+            title: "A ten najväčší darček?",
+            message: "Že môžem byť po tvojom boku, držať ťa za ruku a prežívať s tebou každý jeden deň. Ďakujem za každý tvoj úsmev, objatie a lásku, ktorú mi dávaš. Teraz už poď rozbaliť skutočné darčeky!",
+            voucherCode: "NAVZDY-SPOLU-❤️",
+            signature: "S nekonečnou láskou, len tvoj ❤️"
+        };
+    </script>
+
+    <!-- Plátno pre jemné vznášajúce sa srdiečka a iskričky lásky na pozadí -->
+    <canvas id="snowCanvas" class="fixed inset-0 pointer-events-none z-10"></canvas>
+
+    <!-- ===================================================================== -->
+    <!-- ÚPLNÝ ÚVODNÝ "WOW" POZDRAV PRED TREZOROM                             -->
+    <!-- ===================================================================== -->
+    <div id="introLoveOverlay"
+         class="fixed inset-0 z-50 flex flex-col items-center justify-between px-6 py-9 bg-pine-950 overflow-hidden transition-all duration-700 ease-out select-none">
+        <div class="pointer-events-none absolute -top-20 -left-16 w-72 h-72 rounded-full bg-gold-400/25 blur-3xl aurora-orb-gold"></div>
+        <div class="pointer-events-none absolute top-1/3 -right-20 w-72 h-72 rounded-full bg-rose-500/25 blur-3xl aurora-orb-rose"></div>
+        <div class="pointer-events-none absolute -bottom-24 left-1/4 w-80 h-80 rounded-full bg-pink-500/15 blur-3xl aurora-orb-gold"></div>
+
+        <div class="relative z-10 inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-400/15 border border-gold-300/35 text-gold-200 text-xs tracking-wide backdrop-blur-md">
+            <span>❤️</span>
+            <span id="introSubText">Malý kúsok môjho srdca, len pre teba ✨</span>
+        </div>
+
+        <div class="relative z-10 text-center max-w-sm my-auto">
+            <div id="introMediaContainer" class="mb-5 flex flex-col items-center">
+                <div class="relative w-32 h-32 sm:w-36 sm:h-36 rounded-3xl overflow-hidden bg-gradient-to-br from-rose-500/25 via-pink-400/20 to-pine-800/60 border border-gold-300/50 shadow-[0_0_38px_rgba(244,63,94,0.35)]">
+                    <img id="introPhotoImg" src="" alt="Úvodná spoločná fotka"
+                         onerror="handleSmartImageError(this, 'introHeartFallback')"
+                         class="hidden w-full h-full object-cover">
+                    <div id="introHeartFallback" class="w-full h-full flex items-center justify-center text-4xl">
+                        ❤️
+                    </div>
+                </div>
+                <span id="introPhotoCaptionEl" class="hidden mt-2 text-xs italic text-gold-200/90"></span>
+            </div>
+
+            <h1 id="introLoveHeading" class="font-serif italic text-4xl sm:text-5xl font-bold text-gold-200 love-title-glow mb-4 leading-tight">
+                I lovee youu
+            </h1>
+
+            <div class="h-px w-24 mx-auto bg-gradient-to-r from-transparent via-gold-300/70 to-transparent mb-4"></div>
+
+            <p id="introEnjoyHeading" class="font-serif text-xl sm:text-2xl font-semibold text-cream tracking-wide leading-snug">
+                uži si tieto dníčky naplno
+            </p>
+        </div>
+
+        <div class="relative z-10 w-full max-w-xs text-center">
+            <button type="button" onclick="enterVaultFromIntro()"
+                    class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-gold-400 via-gold-300 to-gold-400 text-pine-950 font-semibold text-sm tracking-wide shadow-[0_10px_30px_rgba(244,63,94,0.38)] hover:brightness-105 active:scale-95 transition-all duration-200 flex items-center justify-center gap-2">
+                <span id="introContinueLabel">Otvoriť prekvapenie</span>
+                <span class="text-base">❤️</span>
+            </button>
+            <p class="text-[11px] text-cream/50 mt-3">Ťukni pre vstup do nášho tajného trezoru</p>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAJNÝ TREZOR LÁSKY (ZÁMOK S PIN KÓDOM + PÍSMENKÁ NA KLÁVESNICI)       -->
+    <!-- ===================================================================== -->
+    <div id="vaultOverlay" class="fixed inset-0 z-40 flex flex-col items-center justify-between px-4 py-6 bg-pine-950/95 backdrop-blur-xl overflow-y-auto transition-all duration-700 ease-out">
+        <div class="w-full max-w-md my-auto rounded-3xl bg-gradient-to-b from-pine-800/95 via-pine-900/95 to-pine-950 border border-gold-300/40 p-5 sm:p-7 text-center gold-glow" id="vaultCard">
+            <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-gold-400/20 border border-gold-300/40 text-2xl mb-3">
+                💖
+            </div>
+
+            <!-- ODPOČÍTAVANIE DO NÁŠHO SPOLOČNÉHO DŇA PRIAMO V TREZORE -->
+            <div id="vaultCountdownBox" class="rounded-2xl bg-pine-950/85 border border-gold-300/30 p-3.5 mb-4">
+                <div class="flex items-center justify-center gap-1.5 text-[10px] uppercase tracking-[0.2em] text-gold-300 font-semibold mb-2.5">
+                    <span>❤️</span>
+                    <span id="vaultCountdownLabel">Odpočítavanie do našej chvíle</span>
+                </div>
+
+                <div id="vaultCountdownDigits" class="grid grid-cols-4 gap-1.5 text-center">
+                    <div class="rounded-xl bg-pine-900/90 border border-gold-300/20 py-2 px-1">
+                        <span data-cd="days" class="font-serif text-lg sm:text-xl font-bold text-gold-200 block leading-none">00</span>
+                        <span class="text-[9px] uppercase tracking-wider text-cream/60 mt-1 block">Dní</span>
+                    </div>
+                    <div class="rounded-xl bg-pine-900/90 border border-gold-300/20 py-2 px-1">
+                        <span data-cd="hours" class="font-serif text-lg sm:text-xl font-bold text-gold-200 block leading-none">00</span>
+                        <span class="text-[9px] uppercase tracking-wider text-cream/60 mt-1 block">Hodín</span>
+                    </div>
+                    <div class="rounded-xl bg-pine-900/90 border border-gold-300/20 py-2 px-1">
+                        <span data-cd="minutes" class="font-serif text-lg sm:text-xl font-bold text-gold-200 block leading-none">00</span>
+                        <span class="text-[9px] uppercase tracking-wider text-cream/60 mt-1 block">Minút</span>
+                    </div>
+                    <div class="rounded-xl bg-pine-900/90 border border-gold-300/20 py-2 px-1">
+                        <span data-cd="seconds" class="font-serif text-lg sm:text-xl font-bold text-gold-300 block leading-none">00</span>
+                        <span class="text-[9px] uppercase tracking-wider text-cream/60 mt-1 block">Sekúnd</span>
+                    </div>
+                </div>
+
+                <div id="vaultCountdownDone" class="hidden py-1.5">
+                    <p class="font-serif text-base font-bold text-gold-200">
+                        ✨ Náš spoločný čas je tu! ✨
+                    </p>
+                    <p class="text-[11px] text-cream/75 mt-0.5">
+                        Zadaj náš tajný kód a odhaľ všetky prekvapenia 💖
+                    </p>
+                </div>
+            </div>
+
+            <h2 class="font-serif text-2xl font-bold text-cream mb-4">Zadaj tajný kód lásky</h2>
+
+            <!-- 6 bodiek / okienok pre PIN -->
+            <div id="pinDotsContainer" class="flex items-center justify-center gap-2.5 mb-2">
+                <!-- Generované dynamicky podľa dĺžky PINu -->
+            </div>
+            <p id="vaultErrorMsg" class="h-4 text-[11px] font-medium text-rose-300 mb-3"></p>
+
+            <!-- Dotyková numerická klávesnica s písmenkami -->
+            <div class="grid grid-cols-3 gap-2.5 max-w-[270px] mx-auto select-none">
+                <button type="button" onclick="pressPinDigit('1')" class="py-2.5 rounded-2xl bg-pine-900/90 border border-gold-300/20 text-cream hover:bg-pine-800 active:scale-95 transition flex flex-col items-center justify-center">
+                    <span class="font-serif text-xl font-semibold leading-none">1</span>
+                    <span class="text-[9px] tracking-widest text-gold-300/60 mt-1">❤️</span>
+                </button>
+                <button type="button" onclick="pressPinDigit('2')" class="py-2.5 rounded-2xl bg-pine-900/90 border border-gold-300/20 text-cream hover:bg-pine-800 active:scale-95 transition flex flex-col items-center justify-center">
+                    <span class="font-serif text-xl font-semibold leading-none">2</span>
+                    <span class="text-[9px] tracking-widest text-gold-300/60 mt-1">ABC</span>
+                </button>
+                <button type="button" onclick="pressPinDigit('3')" class="py-2.5 rounded-2xl bg-pine-900/90 border border-gold-300/20 text-cream hover:bg-pine-800 active:scale-95 transition flex flex-col items-center justify-center">
+                    <span class="font-serif text-xl font-semibold leading-none">3</span>
+                    <span class="text-[9px] tracking-widest text-gold-300/60 mt-1">DEF</span>
+                </button>
+                <button type="button" onclick="pressPinDigit('4')" class="py-2.5 rounded-2xl bg-pine-900/90 border border-gold-300/20 text-cream hover:bg-pine-800 active:scale-95 transition flex flex-col items-center justify-center">
+                    <span class="font-serif text-xl font-semibold leading-none">4</span>
+                    <span class="text-[9px] tracking-widest text-gold-300/60 mt-1">GHI</span>
+                </button>
+                <button type="button" onclick="pressPinDigit('5')" class="py-2.5 rounded-2xl bg-pine-900/90 border border-gold-300/20 text-cream hover:bg-pine-800 active:scale-95 transition flex flex-col items-center justify-center">
+                    <span class="font-serif text-xl font-semibold leading-none">5</span>
+                    <span class="text-[9px] tracking-widest text-gold-300/60 mt-1">JKL</span>
+                </button>
+                <button type="button" onclick="pressPinDigit('6')" class="py-2.5 rounded-2xl bg-pine-900/90 border border-gold-300/20 text-cream hover:bg-pine-800 active:scale-95 transition flex flex-col items-center justify-center">
+                    <span class="font-serif text-xl font-semibold leading-none">6</span>
+                    <span class="text-[9px] tracking-widest text-gold-300/60 mt-1">MNO</span>
+                </button>
+                <button type="button" onclick="pressPinDigit('7')" class="py-2.5 rounded-2xl bg-pine-900/90 border border-gold-300/20 text-cream hover:bg-pine-800 active:scale-95 transition flex flex-col items-center justify-center">
+                    <span class="font-serif text-xl font-semibold leading-none">7</span>
+                    <span class="text-[9px] tracking-widest text-gold-300/60 mt-1">PQRS</span>
+                </button>
+                <button type="button" onclick="pressPinDigit('8')" class="py-2.5 rounded-2xl bg-pine-900/90 border border-gold-300/20 text-cream hover:bg-pine-800 active:scale-95 transition flex flex-col items-center justify-center">
+                    <span class="font-serif text-xl font-semibold leading-none">8</span>
+                    <span class="text-[9px] tracking-widest text-gold-300/60 mt-1">TUV</span>
+                </button>
+                <button type="button" onclick="pressPinDigit('9')" class="py-2.5 rounded-2xl bg-pine-900/90 border border-gold-300/20 text-cream hover:bg-pine-800 active:scale-95 transition flex flex-col items-center justify-center">
+                    <span class="font-serif text-xl font-semibold leading-none">9</span>
+                    <span class="text-[9px] tracking-widest text-gold-300/60 mt-1">WXYZ</span>
+                </button>
+                <button type="button" onclick="clearPinInput()" class="py-3 rounded-2xl bg-pine-950/80 border border-gold-300/15 text-gold-300/80 text-[11px] font-semibold uppercase tracking-wider hover:bg-pine-900 active:scale-95 transition">Vymazať</button>
+                <button type="button" onclick="pressPinDigit('0')" class="py-2.5 rounded-2xl bg-pine-900/90 border border-gold-300/20 text-cream hover:bg-pine-800 active:scale-95 transition flex flex-col items-center justify-center">
+                    <span class="font-serif text-xl font-semibold leading-none">0</span>
+                    <span class="text-[9px] tracking-widest text-gold-300/60 mt-1">✨</span>
+                </button>
+                <button type="button" onclick="backspacePinDigit()" aria-label="Zmazať poslednú číslicu" class="py-3 rounded-2xl bg-pine-950/80 border border-gold-300/15 text-gold-300 text-base font-semibold hover:bg-pine-900 active:scale-95 transition">⌫</button>
+            </div>
+        </div>
+
+        <p class="text-[11px] text-cream/45 text-center pb-1">Vytvorené z čistej lásky len pre teba ❤️</p>
+    </div>
+
+    <!-- Horné romantické svetielka (dekoratívny pás) -->
+    <div class="relative z-20 w-full overflow-hidden py-2 px-3 flex justify-between items-center border-b border-gold-300/15 bg-pine-950/75 backdrop-blur-md">
+        <div class="flex items-center gap-2">
+            <span class="fairy-light w-2 h-2 rounded-full bg-rose-400 shadow-[0_0_8px_#fb7185]" style="--dur:2.1s; --delay:0.1s"></span>
+            <span class="fairy-light w-2 h-2 rounded-full bg-pink-300 shadow-[0_0_8px_#f9a8d4]" style="--dur:2.8s; --delay:0.6s"></span>
+            <span class="fairy-light w-2 h-2 rounded-full bg-amber-300 shadow-[0_0_8px_#fcd34d]" style="--dur:2.4s; --delay:1.1s"></span>
+            <span id="headerDate" class="text-[11px] uppercase tracking-[0.18em] text-gold-200/85 font-medium ml-1">Len pre teba ❤️</span>
+        </div>
+
+        <div class="flex items-center gap-1.5">
+            <button id="musicToggleBtn" type="button" aria-label="Zapnúť romantickú melódiu"
+                class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-pine-800/85 border border-gold-300/30 text-gold-200 hover:bg-pine-700/85 active:scale-95 transition">
+                <span id="musicIcon">🔇</span>
+                <span id="musicLabel">Melódia</span>
+            </button>
+
+            <button type="button" onclick="lockVault()" aria-label="Zamknúť trezor"
+                class="flex items-center gap-1 px-2.5 py-1.5 rounded-full text-xs font-medium bg-pine-900/90 border border-gold-300/20 text-cream/75 hover:text-gold-200 active:scale-95 transition">
+                <span>🔒</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- HLAVNÝ OBSAH STRÁNKY (MOBILE-FIRST MAX-W-LG) -->
+    <main class="relative z-20 max-w-lg mx-auto px-4 pt-6">
+
+        <!-- 1. ÚVODNÁ SEKCIA (HERO) -->
+        <header class="text-center pt-3 pb-7">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold-400/15 border border-gold-300/35 text-gold-200 text-xs font-medium tracking-wide mb-4">
+                <span>❤️</span>
+                <span id="heroSubtitle">Len my dvaja • Náš výnimočný čas</span>
+            </div>
+
+            <h1 class="font-serif text-3xl sm:text-4xl font-bold leading-tight text-cream gold-text-glow mb-4">
+                <span id="heroMainTitle">Z celého srdca ťa ľúbim,</span><br>
+                <span id="heroPartnerName" class="italic text-gold-300">láska moja</span>
+            </h1>
+
+            <p id="heroDescription" class="text-sm sm:text-base text-cream/85 leading-relaxed max-w-md mx-auto mb-6">
+                Pripravil som pre teba 8 tajomných balíčkov...
+            </p>
+
+            <a href="#darceky-sekcia" onclick="triggerHaptic(15)"
+               class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-gold-400 via-gold-300 to-gold-400 text-pine-950 font-semibold text-sm shadow-lg shadow-gold-500/25 hover:brightness-105 active:scale-95 transition">
+                <span>Vybrať si balíček</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+            </a>
+        </header>
+
+        <!-- 2. GALÉRIA SPOLOČNÝCH SPOMIENOK (HORIZONTAL CAROUSEL) -->
+        <section class="mb-9">
+            <div class="flex items-end justify-between mb-3 px-1">
+                <div>
+                    <span class="text-[11px] uppercase tracking-[0.2em] text-gold-300 font-semibold block">Naše spomienky</span>
+                    <h2 class="font-serif text-xl font-semibold text-cream">Chvíle, ktoré milujem</h2>
+                </div>
+                <span class="text-xs text-cream/55">Potiahni →</span>
+            </div>
+
+            <div id="photoCarousel" class="flex gap-3.5 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-2">
+                <!-- Karty sa vygenerujú dynamicky z poľa PHOTOS -->
+            </div>
+        </section>
+
+        <!-- 3. HLAVNÁ SEKCIA — SYSTÉM VÝBERU 8 DARČEKOV -->
+        <section id="darceky-sekcia" class="scroll-mt-6">
+            <div class="flex items-end justify-between mb-3 px-1">
+                <div>
+                    <span class="text-[11px] uppercase tracking-[0.2em] text-gold-300 font-semibold block">Ako si budeš vyberať?</span>
+                    <h2 class="font-serif text-2xl font-semibold text-cream">8 tajomných balíčkov</h2>
+                </div>
+                <div class="text-right">
+                    <span id="progressCounterText" class="text-xs font-semibold text-gold-200 bg-pine-800/90 border border-gold-300/30 px-3 py-1 rounded-full">
+                        0 / 8 odhalených
+                    </span>
+                </div>
+            </div>
+
+            <div class="w-full h-2 bg-pine-900 rounded-full overflow-hidden border border-gold-300/20 mb-4">
+                <div id="progressBarFill" class="h-full bg-gradient-to-r from-gold-500 via-gold-300 to-pink-200 transition-all duration-500 rounded-full" style="width: 0%"></div>
+            </div>
+
+            <!-- SYSTÉM VÝBERU: 1. Losovanie osudu lásky + 2. Výber podľa nálady -->
+            <div class="rounded-3xl bg-gradient-to-br from-pine-900/95 via-pine-900/85 to-berry-800/40 border border-gold-300/30 p-4 mb-5 gold-glow">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3.5">
+                    <div>
+                        <span class="text-[10px] uppercase tracking-[0.18em] text-gold-300 font-semibold block">Nevieš, po ktorom siahnuť?</span>
+                        <p class="text-xs text-cream/85 mt-0.5">Nechaj srdce vyžrebovať tvoj ďalší balíček alebo si vyber podľa nálady:</p>
+                    </div>
+                    <button id="spinDestinyBtn" type="button" onclick="pickRandomGiftByFate()"
+                        class="shrink-0 py-2.5 px-4 rounded-2xl bg-gradient-to-r from-gold-400 via-gold-300 to-gold-400 text-pine-950 font-semibold text-xs tracking-wide shadow-md shadow-gold-500/25 hover:brightness-105 active:scale-95 transition flex items-center justify-center gap-1.5">
+                        <span>🎲</span>
+                        <span>Nechaj vybrať osud</span>
+                    </button>
+                </div>
+
+                <div id="moodFilterBar" class="flex gap-1.5 overflow-x-auto no-scrollbar pt-1">
+                    <button type="button" onclick="setGiftFilter('all')" data-filter="all"
+                        class="filter-pill shrink-0 px-3 py-1.5 rounded-full text-[11px] font-semibold bg-gold-400/25 border border-gold-300 text-gold-200 transition">
+                        ✨ Všetky (8)
+                    </button>
+                    <button type="button" onclick="setGiftFilter('teplo')" data-filter="teplo"
+                        class="filter-pill shrink-0 px-3 py-1.5 rounded-full text-[11px] font-medium bg-pine-950/80 border border-gold-300/20 text-cream/75 transition">
+                        🧣 Zahrej ma
+                    </button>
+                    <button type="button" onclick="setGiftFilter('spolu')" data-filter="spolu"
+                        class="filter-pill shrink-0 px-3 py-1.5 rounded-full text-[11px] font-medium bg-pine-950/80 border border-gold-300/20 text-cream/75 transition">
+                        ❤️ Náš spoločný svet
+                    </button>
+                    <button type="button" onclick="setGiftFilter('sladke')" data-filter="sladke"
+                        class="filter-pill shrink-0 px-3 py-1.5 rounded-full text-[11px] font-medium bg-pine-950/80 border border-gold-300/20 text-cream/75 transition">
+                        💎 Jemné maličkosti
+                    </button>
+                </div>
+            </div>
+
+            <div id="giftsGrid" class="grid grid-cols-2 gap-3.5 sm:gap-4">
+                <!-- 8 romantických kartičiek sa vygeneruje z poľa GIFTS -->
+            </div>
+        </section>
+
+        <!-- 4. FINÁLNE PREKVAPENIE -->
+        <section id="finalSurpriseSection" class="hidden mt-8">
+            <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-berry-800/95 via-pine-900 to-pine-950 border border-gold-300/50 p-6 text-center gold-glow">
+                <div class="inline-block px-3 py-1 rounded-full bg-gold-400/20 border border-gold-300/40 text-gold-200 text-xs font-semibold mb-3" id="finalBadge">
+                    Všetkých 8 balíčkov odhalených ✨
+                </div>
+                <h3 class="font-serif text-2xl font-bold text-gold-200 mb-3" id="finalTitle">
+                    A ten najväčší darček?
+                </h3>
+                <p class="text-sm text-cream/90 leading-relaxed mb-5" id="finalMessage">
+                    ...
+                </p>
+                <div class="rounded-2xl bg-pine-950/80 border border-dashed border-gold-300/50 p-3.5 mb-4">
+                    <span class="block text-[10px] uppercase tracking-widest text-gold-300/85 mb-1">Náš poukaz na lásku</span>
+                    <span id="finalVoucherCode" class="font-mono text-base font-bold tracking-wider text-gold-200">NAVZDY-SPOLU-❤️</span>
+                </div>
+                <p id="finalSignature" class="font-serif italic text-base text-gold-200">
+                    S nekonečnou láskou, len tvoj ❤️
+                </p>
+            </div>
+        </section>
+
+        <footer class="mt-12 text-center text-xs text-cream/45 space-y-2">
+            <p>Vytvorené s nekonečnou láskou len pre teba ❤️</p>
+            <button type="button" onclick="resetAllProgress()" class="underline hover:text-gold-300 transition">
+                Znovu zabaliť všetky prekvapenia (reset)
+            </button>
+        </footer>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- MODÁLNE OKNO (BOTTOM SHEET) PRE DETAIL DARČEKA, PRÍBEH A HÁDANKU     -->
+    <!-- ===================================================================== -->
+    <div id="giftModalBackdrop" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/75 backdrop-blur-sm p-0 sm:p-4" onclick="closeGiftModalOnBackdrop(event)">
+        <div id="giftModalCard" class="modal-animate relative w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl bg-gradient-to-b from-pine-800 to-pine-950 border-t sm:border border-gold-300/45 p-5 sm:p-7 shadow-2xl text-cream">
+            
+            <div class="w-12 h-1.5 bg-cream/20 rounded-full mx-auto mb-4 sm:hidden"></div>
+            
+            <button type="button" onclick="closeGiftModal()" aria-label="Zavrieť okno"
+                class="absolute top-4 right-4 w-9 h-9 rounded-full bg-pine-950/75 border border-gold-300/30 flex items-center justify-center text-cream/80 hover:text-gold-200 active:scale-90 transition">
+                ✕
+            </button>
+
+            <div class="flex items-center gap-3 mb-3">
+                <div id="modalIconContainer" class="w-12 h-12 rounded-2xl bg-gold-400/20 border border-gold-300/40 flex items-center justify-center text-gold-200 shrink-0">
+                </div>
+                <div>
+                    <span id="modalTag" class="text-xs font-semibold uppercase tracking-widest text-gold-300 block">Hádanka #1</span>
+                    <h3 id="modalTitle" class="font-serif text-xl sm:text-2xl font-bold text-cream leading-snug">Tajomná hádanka</h3>
+                </div>
+            </div>
+
+            <div class="rounded-2xl bg-gold-400/15 border border-gold-300/35 px-4 py-3 mb-4 flex items-center gap-3">
+                <span class="text-lg shrink-0">💝</span>
+                <div>
+                    <span class="text-[10px] font-semibold uppercase tracking-wider text-gold-200 block">Ak si ho vyberieš, siahni po tomto balíčku</span>
+                    <p id="modalPackageLook" class="text-xs sm:text-sm font-semibold text-cream">Malý rozkošný balíček</p>
+                </div>
+            </div>
+
+            <div class="h-px w-full bg-gradient-to-r from-transparent via-gold-300/35 to-transparent my-3"></div>
+
+            <div class="rounded-2xl bg-pine-950/65 border border-gold-300/15 p-4 mb-4">
+                <div class="flex items-center gap-2 text-gold-200 text-xs font-semibold uppercase tracking-wider mb-2">
+                    <span>❤️</span>
+                    <span>Prečo som ho vybral práve pre teba</span>
+                </div>
+                <p id="modalStory" class="text-sm text-cream/90 leading-relaxed">
+                    Príbeh darčeka...
+                </p>
+            </div>
+
+            <div class="rounded-2xl bg-berry-800/35 border border-gold-300/30 p-4 mb-4">
+                <div class="flex items-center gap-2 text-gold-200 text-xs font-semibold uppercase tracking-wider mb-2">
+                    <span>🔮</span>
+                    <span>Rozlúšti hádanku — čo sa vnútri ukrýva?</span>
+                </div>
+                <p id="modalHint" class="text-sm text-cream/95 italic leading-relaxed">
+                    Hádanka...
+                </p>
+            </div>
+
+            <div class="mb-5">
+                <div class="flex items-center justify-between mb-1.5">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-gold-200">✨ Tajná indícia na zotretie</span>
+                    <button type="button" onclick="revealScratchInstantly()" class="text-[11px] text-gold-200/80 underline hover:text-gold-200">
+                        Odokryť hneď
+                    </button>
+                </div>
+                <div class="relative w-full h-20 rounded-2xl overflow-hidden border border-gold-300/45 bg-pine-950 flex items-center justify-center p-3 text-center">
+                    <p id="modalSecretClue" class="text-xs sm:text-sm font-medium text-gold-200 select-none">
+                        Tajná indícia...
+                    </p>
+                    <canvas id="scratchCanvas" class="absolute inset-0 w-full h-full rounded-2xl"></canvas>
+                </div>
+            </div>
+
+            <button id="markOpenedBtn" type="button" onclick="toggleCurrentGiftOpened()"
+                class="w-full py-3.5 px-5 rounded-2xl font-semibold text-sm flex items-center justify-center gap-2 transition active:scale-95">
+            </button>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- APLIKAČNÁ LOGIKA                                                     -->
+    <!-- ===================================================================== -->
+    <script>
+        let openedGiftIds = [];
+        let currentActiveGiftId = null;
+        let currentMoodFilter = "all";
+        let isScratchRevealed = false;
+        let isSpinningFate = false;
+        let enteredPin = "";
+
+        function triggerHaptic(pattern = 15) {
+            try {
+                if (navigator.vibrate) {
+                    navigator.vibrate(pattern);
+                }
+            } catch (e) {}
+        }
+
+        function getGiftIconSvg(type, isOpened) {
+            const cls = isOpened ? "w-6 h-6 text-gold-200" : "w-6 h-6 text-gold-300";
+            if (type === "heart") {
+                return `<svg class="${cls}" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>`;
+            }
+            if (type === "star") {
+                return `<svg class="${cls}" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"/></svg>`;
+            }
+            if (type === "sparkles") {
+                return `<svg class="${cls}" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z"/></svg>`;
+            }
+            return `<svg class="${cls}" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"/></svg>`;
+        }
+
+        function spawnGoldSparkles() {
+            const colors = ['#ffe4ea', '#fda4af', '#f43f5e', '#fcd34d', '#ffffff'];
+            for (let i = 0; i < 28; i++) {
+                const spark = document.createElement('div');
+                const size = Math.random() * 6 + 4;
+                spark.style.position = 'fixed';
+                spark.style.left = (20 + Math.random() * 60) + 'vw';
+                spark.style.top = (25 + Math.random() * 45) + 'vh';
+                spark.style.width = size + 'px';
+                spark.style.height = size + 'px';
+                spark.style.borderRadius = '9999px';
+                spark.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                spark.style.boxShadow = '0 0 10px #fda4af';
+                spark.style.pointerEvents = 'none';
+                spark.style.zIndex = '9999';
+                document.body.appendChild(spark);
+
+                const dx = (Math.random() - 0.5) * 180;
+                const dy = (Math.random() - 0.7) * 180;
+                spark.animate([
+                    { transform: 'translate(0, 0) scale(1)', opacity: 1 },
+                    { transform: `translate(${dx}px, ${dy}px) scale(0)`, opacity: 0 }
+                ], {
+                    duration: 700 + Math.random() * 450,
+                    easing: 'cubic-bezier(0.16, 1, 0.3, 1)'
+                }).onfinish = () => spark.remove();
+            }
+        }
+
+        function initIntroLoveScreen() {
+            const loveEl = document.getElementById('introLoveHeading');
+            const enjoyEl = document.getElementById('introEnjoyHeading');
+            const subEl = document.getElementById('introSubText');
+            const btnEl = document.getElementById('introContinueLabel');
+            const photoImg = document.getElementById('introPhotoImg');
+            const heartFallback = document.getElementById('introHeartFallback');
+            const captionEl = document.getElementById('introPhotoCaptionEl');
+
+            if (loveEl && CONFIG.introLoveText) loveEl.textContent = CONFIG.introLoveText;
+            if (enjoyEl && CONFIG.introEnjoyText) enjoyEl.textContent = CONFIG.introEnjoyText;
+            if (subEl && CONFIG.introSubText) subEl.textContent = CONFIG.introSubText;
+            if (btnEl && CONFIG.introButtonText) btnEl.textContent = CONFIG.introButtonText;
+
+            if (photoImg && heartFallback) {
+                const candidates = getImageCandidates(CONFIG.introPhotoUrl);
+                if (candidates.length > 0) {
+                    photoImg.setAttribute('data-candidates', JSON.stringify(candidates));
+                    photoImg.setAttribute('data-cand-idx', '0');
+                    photoImg.src = candidates[0];
+                    photoImg.classList.remove('hidden');
+                    heartFallback.classList.add('hidden');
+                } else {
+                    photoImg.classList.add('hidden');
+                    heartFallback.classList.remove('hidden');
+                }
+            }
+
+            if (captionEl) {
+                if (CONFIG.introPhotoCaption && CONFIG.introPhotoCaption.trim() !== "") {
+                    captionEl.textContent = CONFIG.introPhotoCaption.trim();
+                    captionEl.classList.remove('hidden');
+                } else {
+                    captionEl.classList.add('hidden');
+                }
+            }
+        }
+
+        function enterVaultFromIntro() {
+            triggerHaptic(20);
+            const intro = document.getElementById('introLoveOverlay');
+            const vault = document.getElementById('vaultOverlay');
+            if (!intro) return;
+
+            intro.classList.add('screen-wow-exit');
+            if (vault) {
+                vault.classList.remove('hidden');
+            }
+
+            setTimeout(() => {
+                intro.classList.add('hidden');
+            }, 680);
+        }
+
+        function initVault() {
+            renderPinDots();
+
+            try {
+                if (sessionStorage.getItem(CONFIG.vaultSessionKey) === 'true') {
+                    const intro = document.getElementById('introLoveOverlay');
+                    const overlay = document.getElementById('vaultOverlay');
+                    if (intro) intro.classList.add('hidden');
+                    if (overlay) overlay.classList.add('hidden');
+                    return;
+                }
+            } catch (e) {}
+
+            document.body.style.overflow = 'hidden';
+        }
+
+        function renderPinDots() {
+            const container = document.getElementById('pinDotsContainer');
+            if (!container) return;
+            const targetLen = CONFIG.vaultPin.length;
+            container.innerHTML = '';
+
+            for (let i = 0; i < targetLen; i++) {
+                const isFilled = i < enteredPin.length;
+                const dot = document.createElement('div');
+                dot.className = isFilled
+                    ? "w-8 h-10 rounded-xl bg-gold-400/25 border border-gold-300 flex items-center justify-center font-serif text-lg font-bold text-gold-200 transition-all scale-105"
+                    : "w-8 h-10 rounded-xl bg-pine-900/90 border border-gold-300/25 flex items-center justify-center text-cream/25 text-xs transition-all";
+                dot.textContent = isFilled ? enteredPin[i] : "•";
+                container.appendChild(dot);
+            }
+        }
+
+        function pressPinDigit(digit) {
+            if (enteredPin.length >= CONFIG.vaultPin.length) return;
+            triggerHaptic(15);
+            document.getElementById('vaultErrorMsg').textContent = "";
+            enteredPin += digit;
+            renderPinDots();
+
+            if (enteredPin.length === CONFIG.vaultPin.length) {
+                setTimeout(verifyPinCode, 140);
+            }
+        }
+
+        function backspacePinDigit() {
+            if (enteredPin.length === 0) return;
+            triggerHaptic(10);
+            enteredPin = enteredPin.slice(0, -1);
+            document.getElementById('vaultErrorMsg').textContent = "";
+            renderPinDots();
+        }
+
+        function clearPinInput() {
+            triggerHaptic(10);
+            enteredPin = "";
+            document.getElementById('vaultErrorMsg').textContent = "";
+            renderPinDots();
+        }
+
+        function verifyPinCode() {
+            if (enteredPin === CONFIG.vaultPin) {
+                triggerHaptic([30, 50, 40]);
+                spawnGoldSparkles();
+                try {
+                    sessionStorage.setItem(CONFIG.vaultSessionKey, 'true');
+                } catch (e) {}
+
+                const overlay = document.getElementById('vaultOverlay');
+                overlay.style.opacity = '0';
+                overlay.style.transform = 'scale(1.03)';
+                overlay.style.pointerEvents = 'none';
+                document.body.style.overflow = '';
+
+                setTimeout(() => {
+                    overlay.classList.add('hidden');
+                }, 480);
+            } else {
+                triggerHaptic([60, 40, 60]);
+                const errorEl = document.getElementById('vaultErrorMsg');
+                errorEl.textContent = "Nesprávny kód — skús znova ❤️";
+
+                const card = document.getElementById('vaultCard');
+                card.animate([
+                    { transform: 'translateX(0)' },
+                    { transform: 'translateX(-10px)' },
+                    { transform: 'translateX(10px)' },
+                    { transform: 'translateX(-8px)' },
+                    { transform: 'translateX(8px)' },
+                    { transform: 'translateX(0)' }
+                ], { duration: 360, easing: 'ease-in-out' });
+
+                setTimeout(() => {
+                    enteredPin = "";
+                    renderPinDots();
+                }, 380);
+            }
+        }
+
+        function lockVault() {
+            triggerHaptic(20);
+            enteredPin = "";
+            renderPinDots();
+            document.getElementById('vaultErrorMsg').textContent = "";
+            try {
+                sessionStorage.removeItem(CONFIG.vaultSessionKey);
+            } catch (e) {}
+
+            const overlay = document.getElementById('vaultOverlay');
+            overlay.classList.remove('hidden');
+            overlay.style.opacity = '1';
+            overlay.style.transform = 'scale(1)';
+            overlay.style.pointerEvents = 'auto';
+            document.body.style.overflow = 'hidden';
+        }
+
+        window.addEventListener('keydown', (e) => {
+            const overlay = document.getElementById('vaultOverlay');
+            if (!overlay || overlay.classList.contains('hidden')) return;
+
+            if (e.key >= '0' && e.key <= '9') {
+                pressPinDigit(e.key);
+            } else if (e.key === 'Backspace') {
+                backspacePinDigit();
+            } else if (e.key === 'Escape') {
+                clearPinInput();
+            }
+        });
+
+        function getChristmasTargetDate() {
+            if (CONFIG.countdownTarget) {
+                const parsed = new Date(CONFIG.countdownTarget);
+                if (!isNaN(parsed.getTime())) {
+                    return parsed;
+                }
+            }
+            const now = new Date();
+            let year = now.getFullYear();
+            if (now.getMonth() === 11 && now.getDate() > 25) {
+                year += 1;
+            }
+            return new Date(year, 11, 24, 0, 0, 0);
+        }
+
+        function padZero(num) {
+            return String(Math.max(0, num)).padStart(2, '0');
+        }
+
+        function initChristmasCountdown() {
+            const targetDate = getChristmasTargetDate();
+
+            function updateCountdown() {
+                const now = new Date();
+                const diff = targetDate.getTime() - now.getTime();
+
+                const vaultDigits = document.getElementById('vaultCountdownDigits');
+                const vaultDone = document.getElementById('vaultCountdownDone');
+                const vaultLabel = document.getElementById('vaultCountdownLabel');
+
+                if (diff <= 0) {
+                    if (vaultDigits) vaultDigits.classList.add('hidden');
+                    if (vaultLabel) vaultLabel.classList.add('hidden');
+                    if (vaultDone) vaultDone.classList.remove('hidden');
+                    return;
+                }
+
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+                const minutes = Math.floor((diff / (1000 * 60)) % 60);
+                const seconds = Math.floor((diff / 1000) % 60);
+
+                document.querySelectorAll('[data-cd="days"]').forEach(el => el.textContent = padZero(days));
+                document.querySelectorAll('[data-cd="hours"]').forEach(el => el.textContent = padZero(hours));
+                document.querySelectorAll('[data-cd="minutes"]').forEach(el => el.textContent = padZero(minutes));
+                document.querySelectorAll('[data-cd="seconds"]').forEach(el => el.textContent = padZero(seconds));
+            }
+
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+        }
+
+        function initTexts() {
+            document.getElementById('heroSubtitle').textContent = CONFIG.dateSubtitle;
+            document.getElementById('heroMainTitle').textContent = CONFIG.heroTitle;
+            document.getElementById('heroPartnerName').textContent = CONFIG.partnerName;
+            document.getElementById('heroDescription').textContent = CONFIG.heroMessage;
+
+            document.getElementById('finalBadge').textContent = FINAL_SURPRISE.badge;
+            document.getElementById('finalTitle').textContent = FINAL_SURPRISE.title;
+            document.getElementById('finalMessage').textContent = FINAL_SURPRISE.message;
+            document.getElementById('finalVoucherCode').textContent = FINAL_SURPRISE.voucherCode;
+            document.getElementById('finalSignature').textContent = FINAL_SURPRISE.signature;
+        }
+
+        function loadProgress() {
+            try {
+                const raw = localStorage.getItem(CONFIG.storageKey);
+                openedGiftIds = raw ? JSON.parse(raw) : [];
+                if (!Array.isArray(openedGiftIds)) openedGiftIds = [];
+            } catch (e) {
+                openedGiftIds = [];
+            }
+        }
+
+        function saveProgress() {
+            try {
+                localStorage.setItem(CONFIG.storageKey, JSON.stringify(openedGiftIds));
+            } catch (e) {}
+        }
+
+        function renderPhotoGallery() {
+            const carousel = document.getElementById('photoCarousel');
+            if (!carousel) return;
+            carousel.innerHTML = '';
+
+            PHOTOS.forEach((photo) => {
+                const card = document.createElement('div');
+                card.className = "snap-start shrink-0 w-60 sm:w-64 rounded-3xl overflow-hidden bg-pine-900/90 border border-gold-300/25 shadow-lg";
+
+                const candidates = getImageCandidates(photo.url);
+                if (candidates.length > 0) {
+                    const encodedCandidates = JSON.stringify(candidates).replace(/"/g, '&quot;');
+                    card.innerHTML = `
+                        <div class="relative h-56 w-full bg-pine-950 overflow-hidden">
+                            <img src="${candidates[0]}" alt="${photo.caption}" loading="eager"
+                                 data-candidates="${encodedCandidates}"
+                                 data-cand-idx="0"
+                                 onerror="handleSmartImageError(this)"
+                                 class="w-full h-full object-cover">
+                            <div class="hidden absolute inset-0 flex flex-col items-center justify-center p-4 text-center bg-gradient-to-br from-pine-800 to-pine-950">
+                                <span class="text-2xl mb-2">📸</span>
+                                <span class="text-xs text-gold-200/80">${photo.caption}</span>
+                            </div>
+                        </div>
+                        <div class="p-3.5">
+                            <span class="text-[10px] uppercase tracking-widest text-gold-300 font-semibold block mb-0.5">${photo.date}</span>
+                            <p class="font-serif text-sm text-cream font-medium">${photo.caption}</p>
+                        </div>
+                    `;
+                } else {
+                    card.innerHTML = `
+                        <div class="relative h-56 w-full bg-gradient-to-br from-pine-800 via-pine-900 to-berry-800/40 flex flex-col items-center justify-center p-5 text-center border-b border-gold-300/15">
+                            <div class="w-12 h-12 rounded-2xl bg-gold-400/20 border border-gold-300/35 flex items-center justify-center text-xl mb-3">
+                                ❤️
+                            </div>
+                            <p class="font-serif italic text-sm text-gold-200 leading-snug mb-1">„${photo.caption}“</p>
+                            <span class="text-[10px] text-cream/45">(Priestor pre vašu fotku)</span>
+                        </div>
+                        <div class="p-3.5">
+                            <span class="text-[10px] uppercase tracking-widest text-gold-300 font-semibold block mb-0.5">${photo.date}</span>
+                            <p class="font-serif text-sm text-cream font-medium">${photo.caption}</p>
+                        </div>
+                    `;
+                }
+                carousel.appendChild(card);
+            });
+        }
+
+        function setGiftFilter(filterKey) {
+            if (isSpinningFate) return;
+            triggerHaptic(12);
+            currentMoodFilter = filterKey;
+
+            document.querySelectorAll('#moodFilterBar .filter-pill').forEach((pill) => {
+                const isSelected = pill.getAttribute('data-filter') === filterKey;
+                pill.className = isSelected
+                    ? "filter-pill shrink-0 px-3 py-1.5 rounded-full text-[11px] font-semibold bg-gold-400/25 border border-gold-300 text-gold-200 transition"
+                    : "filter-pill shrink-0 px-3 py-1.5 rounded-full text-[11px] font-medium bg-pine-950/80 border border-gold-300/20 text-cream/75 transition";
+            });
+
+            renderGiftsGrid();
+        }
+
+        function pickRandomGiftByFate() {
+            if (isSpinningFate) return;
+
+            const remaining = GIFTS.filter(g => !openedGiftIds.includes(g.id));
+            if (remaining.length === 0) {
+                triggerHaptic(20);
+                const finalEl = document.getElementById('finalSurpriseSection');
+                if (finalEl) finalEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                return;
+            }
+
+            if (currentMoodFilter !== "all") {
+                setGiftFilter("all");
+            }
+
+            isSpinningFate = true;
+            const btn = document.getElementById('spinDestinyBtn');
+            if (btn) {
+                btn.innerHTML = `<span>✨</span><span>Srdce vyberá...</span>`;
+                btn.classList.add('opacity-80');
+            }
+
+            const chosenGift = remaining[Math.floor(Math.random() * remaining.length)];
+            const totalSteps = remaining.length === 1 ? 4 : 14;
+            let step = 0;
+
+            const interval = setInterval(() => {
+                document.querySelectorAll('.gift-card').forEach(c => c.classList.remove('gift-card-highlight'));
+
+                const candidate = (step === totalSteps - 1)
+                    ? chosenGift
+                    : remaining[step % remaining.length];
+
+                const cardEl = document.querySelector(`[data-gift-id="${candidate.id}"]`);
+                if (cardEl) {
+                    cardEl.classList.add('gift-card-highlight');
+                }
+                triggerHaptic(10);
+                step++;
+
+                if (step >= totalSteps) {
+                    clearInterval(interval);
+                    setTimeout(() => {
+                        document.querySelectorAll('.gift-card').forEach(c => c.classList.remove('gift-card-highlight'));
+                        isSpinningFate = false;
+                        if (btn) {
+                            btn.innerHTML = `<span>🎲</span><span>Nechaj vybrať osud</span>`;
+                            btn.classList.remove('opacity-80');
+                        }
+                        openGiftModal(chosenGift.id);
+                    }, 420);
+                }
+            }, 115);
+        }
+
+        function renderGiftsGrid() {
+            const grid = document.getElementById('giftsGrid');
+            if (!grid) return;
+            grid.innerHTML = '';
+
+            const visibleGifts = currentMoodFilter === "all"
+                ? GIFTS
+                : GIFTS.filter(g => g.category === currentMoodFilter);
+
+            visibleGifts.forEach((gift) => {
+                const isOpened = openedGiftIds.includes(gift.id);
+                const card = document.createElement('button');
+                card.type = 'button';
+                card.setAttribute('data-gift-id', gift.id);
+                card.onclick = () => {
+                    if (!isSpinningFate) openGiftModal(gift.id);
+                };
+
+                card.className = isOpened
+                    ? "gift-card relative text-left rounded-3xl p-4 bg-gradient-to-br from-pine-800/95 to-pine-950 border border-gold-300/65 gold-glow flex flex-col justify-between min-h-[176px]"
+                    : "gift-card relative text-left rounded-3xl p-4 bg-gradient-to-br from-pine-900/90 to-pine-950/95 border border-gold-300/20 hover:border-gold-300/45 flex flex-col justify-between min-h-[176px]";
+
+                card.innerHTML = `
+                    <div class="flex items-start justify-between w-full mb-3">
+                        <div class="w-11 h-11 rounded-2xl ${isOpened ? 'bg-gold-400/25 border-gold-300/50' : 'bg-pine-800/90 border-gold-300/25'} border flex items-center justify-center">
+                            ${getGiftIconSvg(gift.iconType, isOpened)}
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[10px] font-semibold tracking-wider uppercase ${isOpened ? 'bg-gold-400/25 text-gold-200 border border-gold-300/40' : 'bg-pine-950/80 text-cream/65 border border-cream/10'}">
+                            ${isOpened ? '✓ Rozbalené' : `#${gift.id}`}
+                        </span>
+                    </div>
+
+                    <div>
+                        <span class="text-[10px] uppercase tracking-wider text-gold-300/90 font-semibold block mb-1">${gift.moodBadge || `Balíček #${gift.id}`}</span>
+                        <h3 class="font-serif text-base font-bold text-cream leading-snug mb-1">
+                            ${gift.title}
+                        </h3>
+                        <p class="text-[11px] text-gold-200/85 font-medium line-clamp-1 mb-0.5">
+                            💝 ${gift.packageLook || ''}
+                        </p>
+                        <p class="text-xs text-cream/65 line-clamp-1">
+                            ${gift.shortHint}
+                        </p>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+
+            updateProgressUI();
+        }
+
+        function updateProgressUI() {
+            const total = GIFTS.length;
+            const count = openedGiftIds.length;
+            const pct = Math.round((count / total) * 100);
+
+            document.getElementById('progressCounterText').textContent = `${count} / ${total} odhalených`;
+            document.getElementById('progressBarFill').style.width = `${pct}%`;
+
+            const spinBtn = document.getElementById('spinDestinyBtn');
+            if (spinBtn && !isSpinningFate) {
+                if (count >= total) {
+                    spinBtn.innerHTML = `<span>✨</span><span>Všetky balíčky odhalené</span>`;
+                } else {
+                    spinBtn.innerHTML = `<span>🎲</span><span>Nechaj vybrať osud</span>`;
+                }
+            }
+
+            const finalSection = document.getElementById('finalSurpriseSection');
+            if (count >= total) {
+                finalSection.classList.remove('hidden');
+            } else {
+                finalSection.classList.add('hidden');
+            }
+        }
+
+        function openGiftModal(giftId) {
+            const gift = GIFTS.find(g => g.id === giftId);
+            if (!gift) return;
+
+            triggerHaptic(18);
+            currentActiveGiftId = giftId;
+            isScratchRevealed = false;
+
+            const isOpened = openedGiftIds.includes(giftId);
+            document.getElementById('modalIconContainer').innerHTML = getGiftIconSvg(gift.iconType, isOpened);
+            document.getElementById('modalTag').textContent = `${gift.tag} • ${gift.moodBadge || ''}`;
+            document.getElementById('modalTitle').textContent = gift.title;
+            document.getElementById('modalPackageLook').textContent = gift.packageLook || `Hľadaj balíček s číslom #${gift.id}`;
+            document.getElementById('modalStory').textContent = gift.story;
+            document.getElementById('modalHint').textContent = gift.hint;
+            document.getElementById('modalSecretClue').textContent = gift.secretClue;
+
+            updateModalButtonState();
+
+            const backdrop = document.getElementById('giftModalBackdrop');
+            backdrop.classList.remove('hidden');
+            backdrop.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+
+            requestAnimationFrame(() => {
+                initScratchCard();
+            });
+        }
+
+        function closeGiftModal() {
+            const backdrop = document.getElementById('giftModalBackdrop');
+            backdrop.classList.add('hidden');
+            backdrop.classList.remove('flex');
+            document.body.style.overflow = '';
+            currentActiveGiftId = null;
+        }
+
+        function closeGiftModalOnBackdrop(e) {
+            if (e.target.id === 'giftModalBackdrop') {
+                closeGiftModal();
+            }
+        }
+
+        function updateModalButtonState() {
+            const btn = document.getElementById('markOpenedBtn');
+            const isOpened = openedGiftIds.includes(currentActiveGiftId);
+
+            if (isOpened) {
+                btn.className = "w-full py-3.5 px-5 rounded-2xl font-semibold text-sm flex items-center justify-center gap-2 transition active:scale-95 bg-pine-900 border border-gold-300/40 text-gold-200";
+                btn.innerHTML = `<span>✓ Označené ako rozbalené (klikni pre vrátenie)</span>`;
+            } else {
+                btn.className = "w-full py-3.5 px-5 rounded-2xl font-semibold text-sm flex items-center justify-center gap-2 transition active:scale-95 bg-gradient-to-r from-gold-400 via-gold-300 to-gold-400 text-pine-950 shadow-lg shadow-gold-500/25";
+                btn.innerHTML = `<span>💝 Vyberám si tento a rozbaľujem!</span>`;
+            }
+        }
+
+        function toggleCurrentGiftOpened() {
+            if (currentActiveGiftId === null) return;
+            const idx = openedGiftIds.indexOf(currentActiveGiftId);
+
+            if (idx === -1) {
+                openedGiftIds.push(currentActiveGiftId);
+                triggerHaptic([25, 40, 25]);
+                spawnGoldSparkles();
+            } else {
+                openedGiftIds.splice(idx, 1);
+                triggerHaptic(15);
+            }
+
+            saveProgress();
+            renderGiftsGrid();
+            updateModalButtonState();
+
+            if (openedGiftIds.length === GIFTS.length && idx === -1) {
+                setTimeout(() => {
+                    closeGiftModal();
+                    const finalEl = document.getElementById('finalSurpriseSection');
+                    if (finalEl) {
+                        finalEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }
+                }, 450);
+            }
+        }
+
+        function resetAllProgress() {
+            triggerHaptic(20);
+            openedGiftIds = [];
+            saveProgress();
+            renderGiftsGrid();
+        }
+
+        function initScratchCard() {
+            const canvas = document.getElementById('scratchCanvas');
+            if (!canvas) return;
+            const rect = canvas.parentElement.getBoundingClientRect();
+            const dpr = window.devicePixelRatio || 1;
+
+            canvas.width = rect.width * dpr;
+            canvas.height = rect.height * dpr;
+            canvas.style.opacity = '1';
+            canvas.style.pointerEvents = 'auto';
+
+            const ctx = canvas.getContext('2d');
+            ctx.scale(dpr, dpr);
+
+            const grad = ctx.createLinearGradient(0, 0, rect.width, rect.height);
+            grad.addColorStop(0, '#e11d48');
+            grad.addColorStop(0.5, '#fda4af');
+            grad.addColorStop(1, '#be123c');
+            ctx.fillStyle = grad;
+            ctx.fillRect(0, 0, rect.width, rect.height);
+
+            ctx.fillStyle = '#16070d';
+            ctx.font = '600 12px "Plus Jakarta Sans", sans-serif';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText('✨ Zotri prstom pre tajnú indíciu ✨', rect.width / 2, rect.height / 2);
+
+            let isDrawing = false;
+
+            function scratchAt(clientX, clientY) {
+                if (isScratchRevealed) return;
+                const bounds = canvas.getBoundingClientRect();
+                const x = clientX - bounds.left;
+                const y = clientY - bounds.top;
+
+                ctx.globalCompositeOperation = 'destination-out';
+                ctx.beginPath();
+                ctx.arc(x, y, 22, 0, Math.PI * 2);
+                ctx.fill();
+            }
+
+            canvas.onpointerdown = (e) => {
+                isDrawing = true;
+                scratchAt(e.clientX, e.clientY);
+            };
+            canvas.onpointermove = (e) => {
+                if (!isDrawing) return;
+                scratchAt(e.clientX, e.clientY);
+            };
+            canvas.onpointerup = () => {
+                isDrawing = false;
+            };
+            canvas.onpointercancel = () => {
+                isDrawing = false;
+            };
+        }
+
+        function revealScratchInstantly() {
+            const canvas = document.getElementById('scratchCanvas');
+            if (!canvas) return;
+            isScratchRevealed = true;
+            canvas.style.transition = 'opacity 0.35s ease';
+            canvas.style.opacity = '0';
+            canvas.style.pointerEvents = 'none';
+            triggerHaptic(15);
+        }
+
+        function initSnowfall() {
+            const canvas = document.getElementById('snowCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            let particles = [];
+
+            function resize() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+            resize();
+            window.addEventListener('resize', resize);
+
+            const count = Math.min(36, Math.floor(window.innerWidth / 12));
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    size: Math.random() * 5 + 3.5,
+                    speedY: Math.random() * 0.55 + 0.25,
+                    drift: Math.random() * 0.4 - 0.2,
+                    alpha: Math.random() * 0.35 + 0.12,
+                    isHeart: Math.random() > 0.35
+                });
+            }
+
+            function drawHeart(x, y, size, alpha) {
+                ctx.save();
+                ctx.translate(x, y);
+                ctx.fillStyle = `rgba(253, 164, 175, ${alpha})`;
+                ctx.beginPath();
+                const topCurveHeight = size * 0.3;
+                ctx.moveTo(0, topCurveHeight);
+                ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topCurveHeight);
+                ctx.bezierCurveTo(-size / 2, (size + topCurveHeight) / 2, 0, (size + topCurveHeight) / 1.4, 0, size);
+                ctx.bezierCurveTo(0, (size + topCurveHeight) / 1.4, size / 2, (size + topCurveHeight) / 2, size / 2, topCurveHeight);
+                ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topCurveHeight);
+                ctx.closePath();
+                ctx.fill();
+                ctx.restore();
+            }
+
+            function draw() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                for (const p of particles) {
+                    if (p.isHeart) {
+                        drawHeart(p.x, p.y, p.size * 1.6, p.alpha);
+                    } else {
+                        ctx.beginPath();
+                        ctx.arc(p.x, p.y, p.size * 0.35, 0, Math.PI * 2);
+                        ctx.fillStyle = `rgba(255, 228, 234, ${p.alpha + 0.15})`;
+                        ctx.fill();
+                    }
+
+                    p.y -= p.speedY;
+                    p.x += p.drift;
+
+                    if (p.y < -15) {
+                        p.y = canvas.height + 10;
+                        p.x = Math.random() * canvas.width;
+                    }
+                    if (p.x > canvas.width) p.x = 0;
+                    if (p.x < 0) p.x = canvas.width;
+                }
+                requestAnimationFrame(draw);
+            }
+            draw();
+        }
+
+        let audioCtx = null;
+        let isMusicPlaying = false;
+        let melodyTimeout = null;
+
+        const LOVE_MELODY_NOTES = [
+            { freq: 523.25, dur: 550 },
+            { freq: 659.25, dur: 450 },
+            { freq: 783.99, dur: 650 },
+            { freq: 659.25, dur: 450 },
+            { freq: 587.33, dur: 550 },
+            { freq: 698.46, dur: 450 },
+            { freq: 880.00, dur: 750 },
+            { freq: 783.99, dur: 850 },
+            { freq: 659.25, dur: 550 },
+            { freq: 587.33, dur: 550 },
+            { freq: 523.25, dur: 950 }
+        ];
+
+        function playBellNote(freq, durationMs) {
+            if (!audioCtx) return;
+            const now = audioCtx.currentTime;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now);
+
+            gain.gain.setValueAtTime(0.0001, now);
+            gain.gain.exponentialRampToValueAtTime(0.04, now + 0.05);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + durationMs / 1000);
+
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+
+            osc.start(now);
+            osc.stop(now + durationMs / 1000 + 0.05);
+        }
+
+        function startMelodyLoop(index = 0) {
+            if (!isMusicPlaying) return;
+            const note = LOVE_MELODY_NOTES[index % LOVE_MELODY_NOTES.length];
+            playBellNote(note.freq, note.dur * 1.15);
+
+            melodyTimeout = setTimeout(() => {
+                startMelodyLoop(index + 1);
+            }, note.dur + 140);
+        }
+
+        document.getElementById('musicToggleBtn').addEventListener('click', () => {
+            triggerHaptic(15);
+            if (!audioCtx) {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                if (AudioContextClass) {
+                    audioCtx = new AudioContextClass();
+                }
+            }
+            if (audioCtx && audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+
+            isMusicPlaying = !isMusicPlaying;
+            const iconEl = document.getElementById('musicIcon');
+            const labelEl = document.getElementById('musicLabel');
+
+            if (isMusicPlaying) {
+                iconEl.textContent = '🎶';
+                labelEl.textContent = 'Hrá';
+                startMelodyLoop(0);
+            } else {
+                iconEl.textContent = '🔇';
+                labelEl.textContent = 'Melódia';
+                clearTimeout(melodyTimeout);
+            }
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            initIntroLoveScreen();
+            initVault();
+            initChristmasCountdown();
+            loadProgress();
+            initTexts();
+            renderPhotoGallery();
+            renderGiftsGrid();
+            initSnowfall();
+        });
+    </script>
+</body>
+</html>
